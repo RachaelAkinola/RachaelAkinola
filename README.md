@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Rachael Akinola 👋
 
-<!--
-**RachaelAkinola/RachaelAkinola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub portfolio!
 
-Here are some ideas to get you started:
+I am a Conservation Biologist, Research and Development professional, and aspiring DevOps Engineer based in Lagos, Nigeria.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests sit at the intersection of technology, environmental sustainability, scientific research and innovation.
+
+## 💻 Technology & DevOps
+I am developing practical skills in:
+- Linux and Shell Scripting
+- Git and GitHub
+- Docker and Containerisation
+- AWS and Cloud Computing
+- GitHub Actions and CI/CD
+- Python
+
+## 🌿 Conservation & Research
+My professional interests and experience include:
+- Conservation Biology and Biodiversity Research
+- Avian Ecology and Bird Conservation
+- Environmental Sustainability
+- Agroforestry and Land Restoration
+- Plastic Waste Reduction
+- Conservation Education
+
+## 🚀 Current Learning Goals
+- Build practical DevOps projects.
+- Develop automated CI/CD pipelines.
+- Improve my cloud computing skills.
+- Apply technology to environmental and conservation challenges.
+
+## 🤝 Let's Connect
+I am open to learning opportunities, collaborations, research projects and professional networking.
+
+Location: Lagos, Nigeria 
